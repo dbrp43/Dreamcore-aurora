@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#040816">
+<title>aurora.ascii</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="c"></canvas>
+<div id="t">t 00.0</div>
+<pre id="hud"></pre>
+<div id="isl">
+  <div class="mini"><i class="art"></i><span class="eq"><b></b><b></b><b></b><b></b></span></div>
+  <div class="full">
+    <div class="top"><i class="art"></i><div class="meta"><b id="tt"></b><small id="ta"></small></div><span class="eq"><b></b><b></b><b></b><b></b></span></div>
+    <div class="bar"><small id="cu">0:00</small><input id="sk" type="range" min="0" max="1000" value="0"><small id="du">0:00</small></div>
+    <div class="ctl"><button id="pv" aria-label="Previous"></button><button id="pp" aria-label="Play or pause"></button><button id="nx" aria-label="Next"></button></div>
+    <ol id="ls"></ol>
+  </div>
+</div>
+<script src="music.js"></script>
+<script src="aurora.js"></script>
+</body></html>
